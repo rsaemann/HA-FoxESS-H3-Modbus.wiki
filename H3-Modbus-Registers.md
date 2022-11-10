@@ -13,16 +13,27 @@ Address locations may be different for RS485 and LAN connections.
 | `?` | `31004` |PV2-Current|int16|0.1|A|||Y|
 | `?` | `31005` |PV2-Power|int16||W|||Y|
 ||||||||||
+| `?` | `31006` |Grid-Voltage-Phase-L1|int16|0.1|V||suggested||
+| `?` | `31007` |Grid-Voltage-Phase-L2|int16|0.1|V||suggested||
+| `?` | `31008` |Grid-Voltage-Phase-L3|int16|0.1|V||suggested||
+| `?` | `31009` |Grid-Current-Phase-L1|int16|0.1|A|||Y|
+| `?` | `31010` |Grid-Current-Phase L2|int16|0.1|A|||Y|
+| `?` | `31011` |Grid-Current-Phase L3|int16|0.1|A|||Y|
+| `?` | `31012` |Grid-Power-Phase-L1|int16||W||suggested||
+| `?` | `31013` |Grid-Power-Phase-L2|int16||W||suggested||
+| `?` | `31014` |Grid-Power-Phase-L3|int16||W||suggested||
+| `?` | `31015` |Grid-Frequency|int16|0.01|Hz||suggested||
+||||||||||
 | `?` | `31016` |EPS-Voltage-Phase-L1|int16|0.1|V|||Y|
 | `?` | `31017` |EPS-Voltage-Phase-L2|int16|0.1|V|||Y|
 | `?` | `31018` |EPS-Voltage-Phase-L3|int16|0.1|V|||Y|
 | `?` | `31019` |EPS-Current-Phase-L1|int16|0.1|A|||Y|
 | `?` | `31020` |EPS-Current-Phase L2|int16|0.1|A|||Y|
 | `?` | `31021` |EPS-Current-Phase L3|int16|0.1|A|||Y|
-| `?` | `31022` |Power-Phase-L1|int16||W|||Y|
-| `?` | `31023` |Power-Phase-L2|int16||W|||Y|
-| `?` | `31024` |Power-Phase-L3|int16||W|||Y|
-| `?` | `31025` |RFreq|int16|0.01|Hz|power|Frequency (island mode)|Y|
+| `?` | `31022` |EPS-Power-Phase-L1|int16||W|||Y|
+| `?` | `31023` |EPS-Power-Phase-L2|int16||W|||Y|
+| `?` | `31024` |EPS-Power-Phase-L3|int16||W|||Y|
+| `?` | `31025` |EPS-Frequency|int16|0.01|Hz||Frequency (island mode)|Y|
 ||||||||||
 | `?` | `31029` |EPS-Power-Phase-L1|int16||W||same as 31022||
 | `?` | `31030` |EPS-Power-Phase-L2|int16||W||same as 31023||
