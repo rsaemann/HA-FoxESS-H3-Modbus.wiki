@@ -53,8 +53,12 @@ Address locations may be different for RS485 and LAN connections.
 | `?` | `32005` |Battery-Charge-Energy-daily|int16|0.1|kWh|battery|total_increase, daily reset|Y|
 | `?` | `32007` |Battery-Discharge-Energy-total|int16|0.1|kWh|battery|total_increase|Y|
 | `?` | `32008` |Battery-Discharge-Energy-daily|int16|0.1|kWh|battery|total_increase, daily reset|Y|
+| `?` | `32013` |Grid-Consumption-daily|int16|0.1|kWh|smart-meter|total_increase, daily reset|Y|
+| `?` | `32014` |Grid-Consumption-total|int16|0.1|kWh|smart-meter|total_increase|Y|
 | `?` | `32022` |EPS-Energy-total|int16|0.1|kWh||total_increase|Y|
 | `?` | `32023` |EPS-Energy-daily|int16|0.1|kWh||total_increase, daily reset|Y|
+
+32032-32037 smart meter handed values?
 
 **Address Bankand 30000 (RS485)**  
 30000-30011 - Model name in hex - 'H3-8.0-E'
