@@ -34,9 +34,9 @@ Address locations may be different for RS485 and LAN connections.
 | `?` | `31023` |EPS-Power-Phase-L2|int16||W|||Y|
 | `?` | `31024` |EPS-Power-Phase-L3|int16||W|||Y|
 | `?` | `31025` |EPS-Frequency|int16|0.01|Hz||Frequency (island mode)|Y|
-| `?` | `31026` |Smart-Meter-Power-Phase-L1|int16||W|smart-meter|||
-| `?` | `31027` |Smart-Meter-Power-Phase-L2|int16||W|smart-meter|||
-| `?` | `31028` |Smart-Meter-Power-Phase-L3|int16||W|smart-meter|||
+| `?` | `31026` |Smart-Meter-Power-Phase-L1|int16||W|smart-meter|negative=consumption/import|Y|
+| `?` | `31027` |Smart-Meter-Power-Phase-L2|int16||W|smart-meter|negative=consumption/import|Y|
+| `?` | `31028` |Smart-Meter-Power-Phase-L3|int16||W|smart-meter|negative=consumption/import|Y|
 ||||||||||
 | `?` | `31029` |EPS-Power-Phase-L1|int16||W||same as 31022||
 | `?` | `31030` |EPS-Power-Phase-L2|int16||W||same as 31023||
@@ -56,10 +56,10 @@ Address locations may be different for RS485 and LAN connections.
 | `?` | `32005` |Battery-Charge-Energy-daily|int16|0.1|kWh|battery|total_increase, daily reset|Y|
 | `?` | `32007` |Battery-Discharge-Energy-total|int16|0.1|kWh|battery|total_increase|Y|
 | `?` | `32008` |Battery-Discharge-Energy-daily|int16|0.1|kWh|battery|total_increase, daily reset|Y|
-| `?` | `32013` |Grid-Consumption-total|int16|0.1|kWh|smart-meter|total_increase, daily reset (corrected from daily)|Y|
-| `?` | `32014` |Grid-Consumption-daily|int16|0.1|kWh|smart-meter|total_increase (corrected from total)|Y|
-| `?` | `32016` |Yield-total|int16|0.1|kWh|smart-meter|total_increase, daily reset |Y|
-| `?` | `32017` |Yield-daily|int16|0.1|kWh|smart-meter|total_increase|Y|
+| `?` | `32013` |Smart-Meter-Import-total|int16|0.1|kWh|smart-meter|total_increase, daily reset (corrected from daily)|Y|
+| `?` | `32014` |Smart-Meter-Import-daily|int16|0.1|kWh|smart-meter|total_increase (corrected from total)|Y|
+| `?` | `32016` |Smart-Meter-Export-total|int16|0.1|kWh|smart-meter|total_increase, daily reset |Y|
+| `?` | `32017` |Smart-Meter-Export-daily|int16|0.1|kWh|smart-meter|total_increase|Y|
 | `?` | `32022` |EPS-Energy-total|int16|0.1|kWh||total_increase|Y|
 | `?` | `32023` |EPS-Energy-daily|int16|0.1|kWh||total_increase, daily reset|Y|
 
