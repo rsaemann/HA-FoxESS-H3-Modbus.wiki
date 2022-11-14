@@ -34,9 +34,9 @@ Address locations may be different for RS485 and LAN connections.
 | `?` | `31023` |EPS-Power-Phase-L2|int16||W|||Y|
 | `?` | `31024` |EPS-Power-Phase-L3|int16||W|||Y|
 | `?` | `31025` |EPS-Frequency|int16|0.01|Hz||Frequency (island mode)|Y|
-| `?` | `31026` |Grid-Power-Phase-L1|int16||W|smart-meter|||
-| `?` | `31027` |Grid-Power-Phase-L2|int16||W|smart-meter|||
-| `?` | `31028` |Grid-Power-Phase-L3|int16||W|smart-meter|||
+| `?` | `31026` |Smart-Meter-Power-Phase-L1|int16||W|smart-meter|||
+| `?` | `31027` |Smart-Meter-Power-Phase-L2|int16||W|smart-meter|||
+| `?` | `31028` |Smart-Meter-Power-Phase-L3|int16||W|smart-meter|||
 ||||||||||
 | `?` | `31029` |EPS-Power-Phase-L1|int16||W||same as 31022||
 | `?` | `31030` |EPS-Power-Phase-L2|int16||W||same as 31023||
