@@ -16,4 +16,5 @@ In the serial port settings the following parameters work for me:
 * Waiting Time 300, 
 * Protocol "modbus". 
 
-A backup file is attached (by [domerich](https://github.com/domerich), just replace "mySSID" with yourwifi name and "1111" with your wifi password. 
+A backup file is attached (by [domerich](https://github.com/domerich), just replace "mySSID" with yourwifi name and "1111" with your wifi password.
+You can download the file from here: [backup_settings_elfin_EW11.xml](https://raw.githubusercontent.com/rsaemann/HA-FoxESS-H3-Modbus/acd8025432d8c6c007f70ebda9310c0fe3290f55/custom_components/HA-FoxESS-Modbus/backup_settings_elfin_EW11.xml) 
