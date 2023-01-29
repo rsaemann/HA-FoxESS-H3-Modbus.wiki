@@ -62,10 +62,10 @@ To be analysed:
 | `?` | `32005` |Battery-Charge-Energy-daily|int16|0.1|kWh|battery|total_increase, daily reset|Y|
 | `?` | `32007` |Battery-Discharge-Energy-total|int16|0.1|kWh|battery|total_increase|Y|
 | `?` | `32008` |Battery-Discharge-Energy-daily|int16|0.1|kWh|battery|total_increase, daily reset|Y|
-| `?` | `32013` |Smart-Meter-Import-total|int16|0.1|kWh|smart-meter|total_increase, daily reset|Y|
-| `?` | `32014` |Smart-Meter-Import-daily|int16|0.1|kWh|smart-meter|total_increase|Y|
-| `?` | `32016` |Smart-Meter-Export-total|int16|0.1|kWh|smart-meter|total_increase, daily reset |Y|
-| `?` | `32017` |Smart-Meter-Export-daily|int16|0.1|kWh|smart-meter|total_increase|Y|
+| `?` | `32013` |Smart-Meter-Import-total|int16|0.1|kWh|smart-meter|total_increase|Y|
+| `?` | `32014` |Smart-Meter-Import-daily|int16|0.1|kWh|smart-meter|total_increase, daily reset|Y|
+| `?` | `32016` |Smart-Meter-Export-total|int16|0.1|kWh|smart-meter|total_increase |Y|
+| `?` | `32017` |Smart-Meter-Export-daily|int16|0.1|kWh|smart-meter|total_increase, daily reset|Y|
 | `?` | `32022` |Load-Energy-total|int16|0.1|kWh|inverter|total_increase|Y|
 | `?` | `32023` |Load-Energy-daily|int16|0.1|kWh|inverter|total_increase, daily reset|Y|
 
