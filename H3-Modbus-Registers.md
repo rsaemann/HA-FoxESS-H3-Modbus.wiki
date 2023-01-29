@@ -53,6 +53,8 @@ To be analysed:
 | `?` | `31037` |Battery-Temperature|int16|0.1|°C|battery||Y|
 | `?` | `31038` |Battery-SoC|int16||%|battery||Y|
 ||||||||||
+| `?` | `31041` |Inverter State|uint16|||inverter|1:Self-check 2:Ongrid 3:EPS 4:Faul 5:Fault 8:Idle|Y|
+||||||||||
 ||||||||||
 | `?` | `32001` |PV-Energy-total|int16|0.1|kWh|inverter|total_increase|Y|
 | `?` | `32002` |PV-Energy-daily|int16|0.1|kWh|inverter|total_increase, daily reset|Y|
