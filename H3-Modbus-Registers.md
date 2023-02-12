@@ -4,7 +4,9 @@ If you know any further registers please submit them to be added (Many thanks to
 
 To be analysed: 
 * Correct data types (some values are of uint16 or uint32 which will require 2 registers)  
-* Address locations may be different for RS485 and LAN connections.  
+* Address locations may be different for RS485 and LAN connections (Modbus via LAN is not supported by FoxEss so far).  
+
+<img align="left" width=700 src="https://user-images.githubusercontent.com/13150440/218301896-7bb1717a-ea44-4989-82ec-46a6d1f4a73d.svg"><br>
   
 | LAN | RS485 | Name | data_type | scale | unit | device class | Description | Validated with display values |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
